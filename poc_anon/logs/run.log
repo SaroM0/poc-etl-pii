@@ -1,0 +1,9 @@
+2026-03-27 09:22:03,960 INFO Processed sample_contract.pdf with status=success
+2026-03-27 09:22:03,994 INFO Processed sample_profile.docx with status=success
+2026-03-27 09:22:03,995 INFO Run summary written to /home/saro/APIUX/poc-etl-pii/poc_anon/logs/run_summary.json
+2026-03-27 09:26:29,104 INFO Processed sample_contract.pdf with status=success
+2026-03-27 09:26:29,151 INFO Processed sample_profile.docx with status=success
+2026-03-27 09:26:29,152 INFO Run summary written to /home/saro/APIUX/poc-etl-pii/poc_anon/logs/run_summary.json
+2026-03-27 09:26:42,780 INFO Processed sample_contract.pdf with status=success
+2026-03-27 09:26:42,820 INFO Processed sample_profile.docx with status=success
+2026-03-27 09:26:42,820 INFO Run summary written to /home/saro/APIUX/poc-etl-pii/poc_anon/logs/run_summary.json

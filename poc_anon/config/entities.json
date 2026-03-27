@@ -1,0 +1,42 @@
+{
+  "entity_labels": {
+    "PERSON": "[PERSON]",
+    "EMAIL_ADDRESS": "[EMAIL]",
+    "PHONE_NUMBER": "[PHONE]",
+    "ID_NUMBER": "[ID]"
+  },
+  "person_deny_terms": [
+    "Contrato",
+    "Clausula",
+    "Documento",
+    "Ciudad",
+    "Correo",
+    "Telefono",
+    "Cedula",
+    "Direccion",
+    "Servicio",
+    "Numero",
+    "Bogota",
+    "Medellin",
+    "Cali"
+  ],
+  "seed_names": [
+    "Juan Perez",
+    "Maria Gomez",
+    "Ana Torres",
+    "Carlos Ramirez",
+    "Laura Martinez"
+  ],
+  "patterns": {
+    "EMAIL_ADDRESS": [
+      "\\b[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[A-Za-z]{2,}\\b"
+    ],
+    "PHONE_NUMBER": [
+      "(?:(?<=\\D)|^)(?:\\+?57\\s?)?(?:\\(?\\d{3}\\)?[\\s.-]?)?\\d{3}[\\s.-]?\\d{4}(?:(?=\\D)|$)"
+    ],
+    "ID_NUMBER": [
+      "\\b(?:CC|CE|TI|DNI|ID|Documento|Cedula|C\\.C\\.)\\s*[:#-]?\\s*\\d{6,12}\\b",
+      "\\b\\d{8,12}\\b"
+    ]
+  }
+}
